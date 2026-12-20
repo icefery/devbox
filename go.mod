@@ -2,6 +2,8 @@ module go.jetify.com/devbox
 
 go 1.27
 
+toolchain go1.27.5
+
 require (
 	al.essio.dev/pkg/shellescape v1.6.1
 	github.com/AlecAivazis/survey/v2 v2.3.7
